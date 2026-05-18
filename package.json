@@ -1,0 +1,47 @@
+{
+  "name": "@marvinvista/lore-cli",
+  "version": "0.4.0",
+  "description": "Local-first markdown knowledge bases for coding agents.",
+  "type": "module",
+  "bin": {
+    "lore": "./bin/lore.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "eval": "node --test test/lore.test.js",
+    "prepack": "npm run check && npm test",
+    "check": "node --check bin/lore.js && node --check src/cli.js && node --check src/core.js && node --check src/templates.js"
+  },
+  "keywords": [
+    "agents",
+    "markdown",
+    "knowledge-base",
+    "obsidian",
+    "cli"
+  ],
+  "author": "Marvin Vista",
+  "license": "MIT",
+  "homepage": "https://github.com/marvinvista/lore-cli#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marvinvista/lore-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/marvinvista/lore-cli/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "docs",
+    "examples",
+    "README.md",
+    "AGENTS.md",
+    "LICENSE"
+  ]
+}
